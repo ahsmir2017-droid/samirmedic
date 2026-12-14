@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دليل الشبكة الطبية 2026 | أ/ أحمد سمير</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></div>
+      <div><b>دليلك الطبي</b><small>شبكة مقدمي الخدمة 2026</small></div>
+    </div>
+    <div class="author-pill"><span>إعداد: أ/ أحمد سمير</span><img class="me" alt="أ/ أحمد سمير"></div>
+  </div>
+</header>
+
+<div class="welcome" id="welcome"><span class="wi">💚</span>أهلاً بك في خدمة التأمين الطبي<button class="wx" id="wx" aria-label="إغلاق">×</button></div>
+
+<section class="hero">
+  <svg class="pulse-line" viewBox="0 0 1400 120" preserveAspectRatio="none"><path d="M0 60 H380 l25 -40 l30 85 l28 -95 l25 80 l18 -30 H820 l20 -30 l24 60 l20 -40 H1400"/></svg>
+  <span class="plus" style="top:12%;right:6%;font-size:3rem">+</span>
+  <span class="plus" style="bottom:28%;left:4%;font-size:2.4rem;animation-delay:-3s">+</span>
+  <span class="plus" style="top:8%;left:38%;font-size:1.8rem;animation-delay:-5s">+</span>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><i></i> دليل محدث – شبكة 2026</span>
+      <h1 class="display">ابحث عن طبيبك<br><span class="hl">بسهولة وبسرعة</span></h1>
+      <p class="lead">اكتب اسم المرض أو التخصص الطبي أو المنطقة، واختار المحافظة… وهتلاقي المستشفيات والعيادات والمعامل والصيدليات القريبة منك مع العنوان والتليفون.</p>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="photo-frame">
+      <img id="heroImg" src="assets/hero.jpg" alt="دعواتي لكم بالشفاء والصحة والسلامة - أ/ أحمد سمير">
+      <div class="photo-badge"><div class="heart"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.5 1.1 5.3 3 1.8-1.9 3.2-3 5.3-3 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></div><div>أ/ أحمد سمير<small>دعواتي لكم بالشفاء والسلامة</small></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="search-zone" id="search">
+  <div class="search-card">
+    <h2>عن إيه <span>بتدور</span> النهارده؟</h2>
+    <p class="sub">ابحث بالمرض • بالتخصص • بالمنطقة أو العنوان — وحدد المحافظة لنتائج أدق</p>
+    <div class="modes" id="modes">
+      <button class="mode on" data-m="all"><i class="dot"></i>بحث شامل</button>
+      <button class="mode" data-m="disease"><i class="dot"></i>🤒 باسم المرض</button>
+      <button class="mode" data-m="spec"><i class="dot"></i>🩺 بالتخصص</button>
+      <button class="mode" data-m="place"><i class="dot"></i>📍 بالمنطقة / العنوان</button>
+    </div>
+    <div class="search-box">
+      <div class="search-input">
+        <svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="q" type="search" autocomplete="off" placeholder="مثال: سكر، قلب، أسنان، مدينة نصر، شارع التحرير…">
+        <button class="clear-btn" id="clear" aria-label="مسح">×</button>
+        <button class="go-btn" id="go">ابحث الآن</button>
+      </div>
+      <div class="suggest" id="suggest"></div>
+    </div>
+    <div class="filters">
+      <div class="field hot"><label>🩺 التخصص أو المرض</label><select id="cond"></select></div>
+      <div class="field"><label>المحافظة</label><select id="gov"></select></div>
+      <div class="field"><label>المنطقة / المدينة</label><select id="area"></select></div>
+      <div class="field"><label>نوع مقدم الخدمة</label><select id="type"></select></div>
+    </div>
+    <div class="quick" id="quick"><span>بحث سريع:</span></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <section id="results" style="display:none">
+    <div class="res-head">
+      <h3 id="resTitle"></h3>
+      <label class="toggle" id="multiWrap"><input type="checkbox" id="multi" checked> إظهار المستشفيات متعددة التخصصات</label>
+    </div>
+    <div class="notice" id="notice"></div>
+    <div class="grid" id="grid"></div>
+    <div class="more-wrap"><button class="more" id="more">عرض المزيد</button></div>
+  </section>
+
+  <section class="browse" id="browse">
+    <h3>تصفح حسب نوع الخدمة</h3>
+    <p class="s">اختار الفئة اللي محتاجها وبعدين حدد المحافظة</p>
+    <div class="cats" id="cats"></div>
+    <h3>تصفح حسب المحافظة</h3>
+    <p class="s">اضغط على محافظتك لعرض كل مقدمي الخدمة فيها</p>
+    <div class="gov-grid" id="govs"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="dua">دعواتي لكم <span>بالشفاء والصحة</span> والسلامة 💚</div>
+    <div class="sig"><img class="me" alt="أ/ أحمد سمير"><div><b>أ/ أحمد سمير</b><small>البيانات مأخوذة من ملف الشبكة الطبية 2026 — يُرجى التأكد بالاتصال قبل الزيارة</small></div></div>
+  </div>
+</footer>
+<button class="toTop" id="toTop" aria-label="لأعلى">↑</button>
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
